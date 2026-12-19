@@ -22,7 +22,7 @@ export default defineConfig({
 			},
 		},
 	},
-	site: 'https://USTB-806.github.io',
+	site: 'https://ustb-os.github.io',
 	base: '/ustb-os-tutorial',
 	trailingSlash: "always",
 	integrations: [
@@ -36,7 +36,7 @@ export default defineConfig({
 					lang: 'zh-CN',
 				},
 			},
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/USTB-806/ustb-os-tutorial' }],
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/USTB-OS/ustb-os-tutorial' }],
 			customCss: [
 				'./src/styles/custom.css',
 			],

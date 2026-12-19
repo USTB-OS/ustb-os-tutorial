@@ -4,7 +4,7 @@
 
 Online documentation for USTB operating system course.
 
-[Visit this documentation on GitHub Pages](https://ustb-806.github.io/ustb-os-tutorial/).
+[Visit this documentation on GitHub Pages](https://ustb-os.github.io/ustb-os-tutorial/).
 
 ## Build
 
